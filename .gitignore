@@ -1,0 +1,11 @@
+target/
+test-output/
+allure-results/
+allure-report/
+screenshots/
+.allure/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
